@@ -1,0 +1,17 @@
+Variable,Model,Coef,SE,p_value
+Intercept,Country FE,2.6641,1.4928,0.0767
+GDP_Growth,Country FE,0.2924,0.1273,0.0233
+Interest_Rate,Country FE,0.0782,0.1346,0.5623
+Gov_Effectiveness,Country FE,1.7997,0.8808,0.0431
+Intercept,Two-way FE,-0.3722,2.5121,0.8825
+GDP_Growth,Two-way FE,0.559,0.2247,0.0145
+Interest_Rate,Two-way FE,0.4286,0.2185,0.0525
+Gov_Effectiveness,Two-way FE,-0.355,1.4021,0.8006
+Intercept,"Two-way FE, Driscoll-Kraay",-0.3722,3.1418,0.9059
+GDP_Growth,"Two-way FE, Driscoll-Kraay",0.559,0.2537,0.0298
+Interest_Rate,"Two-way FE, Driscoll-Kraay",0.4286,0.2658,0.1099
+Gov_Effectiveness,"Two-way FE, Driscoll-Kraay",-0.355,1.2233,0.7723
+Intercept,Random effects,1.4948,2.5164,0.5535
+GDP_Growth,Random effects,0.2905,0.0953,0.0028
+Interest_Rate,Random effects,0.1734,0.1645,0.2937
+Gov_Effectiveness,Random effects,3.1276,1.2013,0.0103

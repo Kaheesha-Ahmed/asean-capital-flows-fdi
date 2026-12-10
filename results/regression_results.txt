@@ -1,0 +1,182 @@
+ASEAN CAPITAL FLOWS & FINANCIAL STABILITY, 2000-2025
+
+DESCRIPTIVE STATISTICS
+                   count   mean    std    min     max
+FDI_GDP            156.0  5.825  7.500 -2.757  32.262
+GDP_Growth         156.0  4.842  2.907 -9.518  14.520
+Interest_Rate      142.0  7.759  3.565  3.060  18.945
+Gov_Effectiveness  150.0  0.470  0.828 -0.972   2.310
+
+CORRELATION MATRIX (pairwise-complete)
+                   FDI_GDP  GDP_Growth  Interest_Rate  Gov_Effectiveness
+FDI_GDP              1.000       0.100         -0.301              0.808
+GDP_Growth           0.100       1.000          0.171             -0.033
+Interest_Rate       -0.301       0.171          1.000             -0.593
+Gov_Effectiveness    0.808      -0.033         -0.593              1.000
+
+COUNTRY FIXED-EFFECTS MODEL
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                FDI_GDP   R-squared:                        0.0868
+Estimator:                   PanelOLS   R-squared (Between):              0.3311
+No. Observations:                 136   R-squared (Within):               0.0868
+Date:                Wed, Dec 09 2026   R-squared (Overall):              0.2920
+Time:                        10:04:31   Log-likelihood                   -325.86
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      4.0254
+Entities:                           6   P-value                           0.0090
+Avg Obs:                       22.667   Distribution:                   F(3,127)
+Min Obs:                       19.000                                           
+Max Obs:                       25.000   F-statistic (robust):             3.8175
+                                        P-value                           0.0117
+Time periods:                      25   Distribution:                   F(3,127)
+Avg Obs:                       5.4400                                           
+Min Obs:                       3.0000                                           
+Max Obs:                       6.0000                                           
+                                                                                
+                                 Parameter Estimates                                 
+=====================================================================================
+                   Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+-------------------------------------------------------------------------------------
+Intercept             2.6641     1.4928     1.7847     0.0767     -0.2898      5.6180
+GDP_Growth            0.2924     0.1273     2.2967     0.0233      0.0405      0.5443
+Interest_Rate         0.0782     0.1346     0.5809     0.5623     -0.1881      0.3445
+Gov_Effectiveness     1.7997     0.8808     2.0431     0.0431      0.0567      3.5427
+=====================================================================================
+
+F-test for Poolability: 31.625
+P-value: 0.0000
+Distribution: F(5,127)
+
+Included effects: Entity
+
+TWO-WAY FIXED-EFFECTS MODEL
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                FDI_GDP   R-squared:                        0.1464
+Estimator:                   PanelOLS   R-squared (Between):             -0.2442
+No. Observations:                 136   R-squared (Within):              -0.1341
+Date:                Wed, Dec 09 2026   R-squared (Overall):             -0.2331
+Time:                        10:04:31   Log-likelihood                   -305.00
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      5.8901
+Entities:                           6   P-value                           0.0009
+Avg Obs:                       22.667   Distribution:                   F(3,103)
+Min Obs:                       19.000                                           
+Max Obs:                       25.000   F-statistic (robust):             2.6148
+                                        P-value                           0.0551
+Time periods:                      25   Distribution:                   F(3,103)
+Avg Obs:                       5.4400                                           
+Min Obs:                       3.0000                                           
+Max Obs:                       6.0000                                           
+                                                                                
+                                 Parameter Estimates                                 
+=====================================================================================
+                   Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+-------------------------------------------------------------------------------------
+Intercept            -0.3722     2.5121    -0.1482     0.8825     -5.3545      4.6100
+GDP_Growth            0.5590     0.2247     2.4875     0.0145      0.1133      1.0047
+Interest_Rate         0.4286     0.2185     1.9615     0.0525     -0.0047      0.8620
+Gov_Effectiveness    -0.3550     1.4021    -0.2532     0.8006     -3.1358      2.4258
+=====================================================================================
+
+F-test for Poolability: 7.2850
+P-value: 0.0000
+Distribution: F(29,103)
+
+Included effects: Entity, Time
+
+DRISCOLL-KRAAY ROBUSTNESS MODEL
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                FDI_GDP   R-squared:                        0.1464
+Estimator:                   PanelOLS   R-squared (Between):             -0.2442
+No. Observations:                 136   R-squared (Within):              -0.1341
+Date:                Wed, Dec 09 2026   R-squared (Overall):             -0.2331
+Time:                        10:04:31   Log-likelihood                   -305.00
+Cov. Estimator:        Driscoll-Kraay                                           
+                                        F-statistic:                      5.8901
+Entities:                           6   P-value                           0.0009
+Avg Obs:                       22.667   Distribution:                   F(3,103)
+Min Obs:                       19.000                                           
+Max Obs:                       25.000   F-statistic (robust):             3.2443
+                                        P-value                           0.0250
+Time periods:                      25   Distribution:                   F(3,103)
+Avg Obs:                       5.4400                                           
+Min Obs:                       3.0000                                           
+Max Obs:                       6.0000                                           
+                                                                                
+                                 Parameter Estimates                                 
+=====================================================================================
+                   Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+-------------------------------------------------------------------------------------
+Intercept            -0.3722     3.1418    -0.1185     0.9059     -6.6032      5.8588
+GDP_Growth            0.5590     0.2537     2.2031     0.0298      0.0558      1.0623
+Interest_Rate         0.4286     0.2658     1.6127     0.1099     -0.0985      0.9558
+Gov_Effectiveness    -0.3550     1.2233    -0.2902     0.7723     -2.7812      2.0712
+=====================================================================================
+
+F-test for Poolability: 7.2850
+P-value: 0.0000
+Distribution: F(29,103)
+
+Included effects: Entity, Time
+
+RANDOM-EFFECTS MODEL
+                        RandomEffects Estimation Summary                        
+================================================================================
+Dep. Variable:                FDI_GDP   R-squared:                        0.1183
+Estimator:              RandomEffects   R-squared (Between):              0.5089
+No. Observations:                 136   R-squared (Within):               0.0794
+Date:                Wed, Dec 09 2026   R-squared (Overall):              0.4375
+Time:                        10:04:31   Log-likelihood                   -329.75
+Cov. Estimator:            Unadjusted                                           
+                                        F-statistic:                      5.7951
+Entities:                           6   P-value                           0.0009
+Avg Obs:                       22.667   Distribution:                   F(3,132)
+Min Obs:                       19.000                                           
+Max Obs:                       25.000   F-statistic (robust):             5.7951
+                                        P-value                           0.0009
+Time periods:                      25   Distribution:                   F(3,132)
+Avg Obs:                       5.4400                                           
+Min Obs:                       3.0000                                           
+Max Obs:                       6.0000                                           
+                                                                                
+                                 Parameter Estimates                                 
+=====================================================================================
+                   Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+-------------------------------------------------------------------------------------
+Intercept             1.4948     2.5164     0.5940     0.5535     -3.4829      6.4726
+GDP_Growth            0.2905     0.0953     3.0485     0.0028      0.1020      0.4790
+Interest_Rate         0.1734     0.1645     1.0543     0.2937     -0.1519      0.4988
+Gov_Effectiveness     3.1276     1.2013     2.6035     0.0103      0.7513      5.5039
+=====================================================================================
+
+HAUSMAN TEST (country FE vs RE)
+Statistic: 5.8369
+P-value: 0.1198
+
+PRELIMINARY VIF
+         Variable   VIF
+            const 1.000
+       GDP_Growth 1.052
+    Interest_Rate 1.623
+Gov_Effectiveness 1.566
+
+ROBUSTNESS CHECKS
+                                 Check   N          Variable    Coef     SE  p_value
+       Country FE, excluding Singapore 115        GDP_Growth  0.2178 0.0422   0.0000
+       Country FE, excluding Singapore 115     Interest_Rate  0.0963 0.1254   0.4442
+       Country FE, excluding Singapore 115 Gov_Effectiveness  1.7783 0.7102   0.0138
+       Two-way FE, excluding Singapore 115        GDP_Growth  0.3400 0.0845   0.0001
+       Two-way FE, excluding Singapore 115     Interest_Rate  0.0935 0.1250   0.4565
+       Two-way FE, excluding Singapore 115 Gov_Effectiveness  1.7825 0.7501   0.0198
+         Country FE, excluding 2020-21 126        GDP_Growth  0.3446 0.1816   0.0602
+         Country FE, excluding 2020-21 126     Interest_Rate  0.1214 0.1389   0.3841
+         Country FE, excluding 2020-21 126 Gov_Effectiveness  1.8019 0.8757   0.0419
+         Two-way FE, excluding 2020-21 126        GDP_Growth  0.4001 0.2307   0.0861
+         Two-way FE, excluding 2020-21 126     Interest_Rate  0.3272 0.2106   0.1236
+         Two-way FE, excluding 2020-21 126 Gov_Effectiveness -0.1157 1.3475   0.9318
+Country FE, GDP growth lagged one year 130     GDP_Growth_L1 -0.1532 0.1726   0.3765
+Country FE, GDP growth lagged one year 130     Interest_Rate  0.2692 0.1340   0.0467
+Country FE, GDP growth lagged one year 130 Gov_Effectiveness  2.6856 0.8852   0.0030

@@ -1,0 +1,16 @@
+Check,N,Variable,Coef,SE,p_value
+"Country FE, excluding Singapore",115,GDP_Growth,0.2178,0.0422,0.0
+"Country FE, excluding Singapore",115,Interest_Rate,0.0963,0.1254,0.4442
+"Country FE, excluding Singapore",115,Gov_Effectiveness,1.7783,0.7102,0.0138
+"Two-way FE, excluding Singapore",115,GDP_Growth,0.34,0.0845,0.0001
+"Two-way FE, excluding Singapore",115,Interest_Rate,0.0935,0.125,0.4565
+"Two-way FE, excluding Singapore",115,Gov_Effectiveness,1.7825,0.7501,0.0198
+"Country FE, excluding 2020-21",126,GDP_Growth,0.3446,0.1816,0.0602
+"Country FE, excluding 2020-21",126,Interest_Rate,0.1214,0.1389,0.3841
+"Country FE, excluding 2020-21",126,Gov_Effectiveness,1.8019,0.8757,0.0419
+"Two-way FE, excluding 2020-21",126,GDP_Growth,0.4001,0.2307,0.0861
+"Two-way FE, excluding 2020-21",126,Interest_Rate,0.3272,0.2106,0.1236
+"Two-way FE, excluding 2020-21",126,Gov_Effectiveness,-0.1157,1.3475,0.9318
+"Country FE, GDP growth lagged one year",130,GDP_Growth_L1,-0.1532,0.1726,0.3765
+"Country FE, GDP growth lagged one year",130,Interest_Rate,0.2692,0.134,0.0467
+"Country FE, GDP growth lagged one year",130,Gov_Effectiveness,2.6856,0.8852,0.003
