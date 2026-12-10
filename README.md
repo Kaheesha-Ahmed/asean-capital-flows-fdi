@@ -103,4 +103,4 @@ Interactive versions (Datawrapper): [GDP growth](https://www.datawrapper.de/_/lf
 
 ## Author
 
-[Your Name] ·www.linkedin.com/in/kaheesha-ahmed-2a6136260
+Kaheesha-Ahmed·www.linkedin.com/in/kaheesha-ahmed-2a6136260
