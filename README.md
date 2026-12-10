@@ -61,7 +61,7 @@ Standard errors clustered by country are not reported, because six clusters are 
 ## Reproduce
 
 ```bash
-git clone https://github.com/<your-username>/asean-capital-flows-fdi.git
+git clone https://github.com/Kaheesha-Ahmed/asean-capital-flows-fdi.git
 cd asean-capital-flows-fdi
 pip install -r requirements.txt
 python src/asean_analysis.py
@@ -103,4 +103,4 @@ Interactive versions (Datawrapper): [GDP growth](https://www.datawrapper.de/_/lf
 
 ## Author
 
-[Your Name] · [LinkedIn URL]
+[Your Name] ·www.linkedin.com/in/kaheesha-ahmed-2a6136260
